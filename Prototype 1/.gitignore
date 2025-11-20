@@ -38,9 +38,7 @@ consulo/
 *.mdb
 *.opendb
 *.VC.db
-*.dylib
-*.meta
-*.unity
+
 # Unity3D generated meta files
 *.pidb.meta
 *.pdb.meta
